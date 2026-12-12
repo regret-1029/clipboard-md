@@ -1,0 +1,1 @@
+{"bin":{"clipboard-md":"cli.js"},"description":"Turn a folder of screenshots into Markdown image references with real pixel sizes. Zero dependencies.","engines":{"node":">=18"},"keywords":["markdown","screenshots","images","cli","zero-dependency"],"license":"MIT","name":"clipboard-md","scripts":{"test":"node --test"},"version":"1.0.0"}
